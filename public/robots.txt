@@ -1,0 +1,5 @@
+User-agent: *
+Disallow: /crew/
+Disallow: /api/crew-submission
+Disallow: /api/crew-export
+Disallow: /.netlify/functions/crew-photo
